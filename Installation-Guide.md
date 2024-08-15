@@ -50,5 +50,5 @@ If everything is set up correctly, the application will start, and you can acces
 http://localhost:8080
 ```
 If you have Intellij IDEA => 
-<img src="https://github.com/Ruyllex/ecommerce/blob/main/src/main/resources/static/img/Capturas de pantalla 15_8_2024 14_36_23.png" alt="StartButtom" width="500" height="500"/>
+<img src="https://github.com/Ruyllex/ecommerce/blob/main/src/main/resources/static/img/Capturas de pantalla 15_8_2024 14_36_23.png" alt="StartButtom" width="1000" height="500"/>
 
