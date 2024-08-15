@@ -1,4 +1,4 @@
-# Installation Guide
+
 
 This section provides a step-by-step guide to setting up the eCommerce platform on your local machine or server. By following these instructions, you'll have the platform up and running in no time.
 
