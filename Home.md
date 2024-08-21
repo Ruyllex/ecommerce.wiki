@@ -6,10 +6,7 @@ Welcome to the documentation of our e-commerce project. Here you will find all t
 
 - [Introduction](Introduction)
 - [Installation Guide](Installation-Guide)
-- [Configuration](Configuration)
 - [Usage](Usage)
 - [Features](Features)
 - [API](API)
-- [Contributing](Contributing)
-- [FAQ](FAQ)
 
